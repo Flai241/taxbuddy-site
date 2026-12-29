@@ -1,29 +1,29 @@
 /* TaxBuddy public site — shared styles. No external fonts or trackers. */
 
 :root {
-  --ink: #10231f;
-  --ink-soft: #33443f;
-  --muted: #61736d;
-  --bg: #f6f7f2;
+  --ink: #0c1b33;
+  --ink-soft: #334155;
+  --muted: #5f6f85;
+  --bg: #f5f8fc;
   --surface: #ffffff;
-  --surface-soft: #eef3ee;
-  --line: #dce5df;
-  --brand: #0f6b58;
-  --brand-strong: #0b5646;
-  --brand-bright: #1fb58b;
-  --mint: #bdf3df;
-  --amber: #ffd166;
-  --amber-soft: #fff3cc;
-  --coral: #ff8a65;
-  --dark: #081b17;
-  --dark-soft: #102d26;
+  --surface-soft: #eef4fb;
+  --line: #dbe5f1;
+  --brand: #2563eb;
+  --brand-strong: #1d4ed8;
+  --brand-bright: #60a5fa;
+  --mint: #bfdbfe;
+  --accent-soft: #e8f0ff;
+  --coral: #ef6f6c;
+  --dark: #07162e;
+  --dark-soft: #0b2545;
   --white: #ffffff;
   --danger-soft: #fff1e8;
+  --warning-soft: #fff3cc;
   --radius-lg: 28px;
   --radius-md: 20px;
   --radius-sm: 14px;
-  --shadow-lg: 0 28px 70px rgba(8, 27, 23, 0.12);
-  --shadow-md: 0 14px 36px rgba(8, 27, 23, 0.08);
+  --shadow-lg: 0 28px 70px rgba(7, 22, 46, 0.14);
+  --shadow-md: 0 14px 36px rgba(7, 22, 46, 0.09);
   --container: 1120px;
 }
 
@@ -93,8 +93,8 @@ code {
 }
 
 ::selection {
-  background: var(--amber);
-  color: var(--dark);
+  background: #bfdbfe;
+  color: #0b1f3a;
 }
 
 .skip-link {
@@ -126,8 +126,8 @@ code {
   position: sticky;
   top: 0;
   z-index: 50;
-  border-bottom: 1px solid rgba(220, 229, 223, 0.8);
-  background: rgba(246, 247, 242, 0.9);
+  border-bottom: 1px solid rgba(219, 229, 241, 0.85);
+  background: rgba(245, 248, 252, 0.9);
   backdrop-filter: blur(16px);
 }
 
@@ -158,7 +158,7 @@ code {
   border-radius: 12px;
   background: var(--brand);
   color: var(--white);
-  box-shadow: 0 8px 18px rgba(15, 107, 88, 0.22);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.26);
 }
 
 .brand-mark svg {
@@ -219,25 +219,25 @@ code {
 .btn:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(31, 181, 139, 0.55);
+  outline: 3px solid rgba(59, 130, 246, 0.55);
   outline-offset: 3px;
 }
 
 .btn-primary {
-  background: var(--amber);
-  color: var(--dark);
-  box-shadow: 0 12px 26px rgba(255, 209, 102, 0.22);
+  background: var(--brand);
+  color: var(--white);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.3);
 }
 
 .btn-primary:hover {
-  background: #ffdb7d;
-  box-shadow: 0 16px 32px rgba(255, 209, 102, 0.3);
+  background: var(--brand-strong);
+  box-shadow: 0 16px 32px rgba(37, 99, 235, 0.36);
 }
 
 .btn-dark {
   background: var(--brand);
   color: var(--white);
-  box-shadow: 0 12px 26px rgba(15, 107, 88, 0.22);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.25);
 }
 
 .btn-dark:hover {
@@ -282,9 +282,9 @@ summary:focus-visible {
   overflow: hidden;
   padding: 72px 0 88px;
   background:
-    radial-gradient(circle at 88% 12%, rgba(31, 181, 139, 0.28), transparent 32%),
-    radial-gradient(circle at 4% 82%, rgba(255, 209, 102, 0.16), transparent 28%),
-    linear-gradient(135deg, #071814 0%, #0d2a23 56%, #124236 100%);
+    radial-gradient(circle at 88% 12%, rgba(59, 130, 246, 0.22), transparent 34%),
+    radial-gradient(circle at 4% 82%, rgba(96, 165, 250, 0.1), transparent 30%),
+    linear-gradient(135deg, #06152b 0%, #0a2240 56%, #0f3054 100%);
   color: var(--white);
 }
 
@@ -317,9 +317,9 @@ summary:focus-visible {
   gap: 8px;
   margin-bottom: 20px;
   padding: 7px 13px;
-  border: 1px solid rgba(189, 243, 223, 0.25);
+  border: 1px solid rgba(147, 197, 253, 0.3);
   border-radius: 999px;
-  background: rgba(189, 243, 223, 0.09);
+  background: rgba(59, 130, 246, 0.14);
   color: var(--mint);
   font-size: 0.82rem;
   font-weight: 700;
@@ -331,7 +331,7 @@ summary:focus-visible {
   height: 7px;
   border-radius: 50%;
   background: var(--brand-bright);
-  box-shadow: 0 0 0 4px rgba(31, 181, 139, 0.16);
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.2);
 }
 
 .hero h1 {
@@ -340,7 +340,7 @@ summary:focus-visible {
 }
 
 .grad {
-  background: linear-gradient(100deg, #bdf3df 10%, #ffd166 96%);
+  background: linear-gradient(100deg, #bfdbfe 10%, #60a5fa 90%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -381,7 +381,7 @@ summary:focus-visible {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--amber);
+  background: var(--brand-bright);
   content: "";
 }
 
@@ -406,7 +406,7 @@ summary:focus-visible {
 .phone-screen {
   overflow: hidden;
   border-radius: 31px;
-  background: #f3f6f4;
+  background: #f3f6fb;
   color: var(--ink);
 }
 
@@ -451,8 +451,8 @@ summary:focus-visible {
   gap: 10px;
   padding: 18px 14px 20px;
   background:
-    radial-gradient(circle at 100% 0%, rgba(31, 181, 139, 0.09), transparent 34%),
-    #eef3ef;
+    radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.1), transparent 34%),
+    #eef4fb;
 }
 
 .bubble {
@@ -461,7 +461,7 @@ summary:focus-visible {
   border-radius: 17px;
   font-size: 0.82rem;
   line-height: 1.4;
-  box-shadow: 0 3px 10px rgba(8, 27, 23, 0.06);
+  box-shadow: 0 3px 10px rgba(7, 22, 46, 0.06);
 }
 
 .bubble-user {
@@ -490,7 +490,7 @@ summary:focus-visible {
   border-radius: 17px;
   border-bottom-left-radius: 6px;
   background: var(--white);
-  box-shadow: 0 6px 18px rgba(8, 27, 23, 0.07);
+  box-shadow: 0 6px 18px rgba(7, 22, 46, 0.07);
 }
 
 .card-label {
@@ -635,12 +635,12 @@ summary:focus-visible {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--surface);
-  box-shadow: 0 4px 0 rgba(8, 27, 23, 0.02);
+  box-shadow: 0 4px 0 rgba(7, 22, 46, 0.02);
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .feature-card:hover {
-  border-color: #c9d9d0;
+  border-color: #c7d7f0;
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -676,8 +676,8 @@ summary:focus-visible {
   margin-top: 14px;
   padding: 3px 9px;
   border-radius: 999px;
-  background: var(--amber-soft);
-  color: #735300;
+  background: var(--accent-soft);
+  color: var(--brand-strong);
   font-size: 0.72rem;
   font-weight: 800;
 }
@@ -745,8 +745,8 @@ summary:focus-visible {
   overflow: hidden;
   border-color: transparent;
   background:
-    radial-gradient(circle at 100% 0%, rgba(31, 181, 139, 0.28), transparent 36%),
-    linear-gradient(145deg, #0b211b 0%, #113b2f 100%);
+    radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.2), transparent 38%),
+    linear-gradient(145deg, #07182f 0%, #0d2b4f 100%);
   color: var(--white);
   box-shadow: var(--shadow-lg);
 }
@@ -785,8 +785,8 @@ summary:focus-visible {
 .plan-badge {
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--amber);
-  color: var(--dark);
+  background: var(--brand);
+  color: var(--white);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.04em;
@@ -848,13 +848,13 @@ summary:focus-visible {
   height: 19px;
   margin-top: 3px;
   border-radius: 50%;
-  background: rgba(15, 107, 88, 0.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%230f6b58' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7'/%3E%3C/svg%3E") center / 15px no-repeat;
+  background: rgba(37, 99, 235, 0.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%232563eb' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7'/%3E%3C/svg%3E") center / 15px no-repeat;
   content: "";
 }
 
 .featured .plan-list li::before {
-  background-color: rgba(189, 243, 223, 0.16);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23bdf3df' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7'/%3E%3C/svg%3E");
+  background-color: rgba(191, 219, 254, 0.16);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23bfdbfe' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7'/%3E%3C/svg%3E");
 }
 
 .price-card .btn {
@@ -883,10 +883,12 @@ summary:focus-visible {
 .faq-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: 14px;
 }
 
 .faq-item {
+  align-self: start;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: var(--surface);
@@ -899,6 +901,14 @@ summary:focus-visible {
   font-size: 0.98rem;
   font-weight: 750;
   list-style: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.16s ease;
+}
+
+.faq-item summary:hover {
+  color: var(--brand);
 }
 
 .faq-item summary::-webkit-details-marker {
@@ -922,7 +932,18 @@ summary:focus-visible {
   transform: translateY(-50%);
 }
 
+.faq-item[open] {
+  border-color: #c7d7f0;
+  box-shadow: 0 8px 22px rgba(7, 22, 46, 0.06);
+}
+
+.faq-item[open] summary {
+  color: var(--brand-strong);
+}
+
 .faq-item[open] summary::after {
+  background: var(--brand);
+  color: var(--white);
   content: "–";
 }
 
@@ -954,8 +975,8 @@ summary:focus-visible {
   padding: 48px;
   border-radius: var(--radius-lg);
   background:
-    radial-gradient(circle at 92% 20%, rgba(255, 209, 102, 0.22), transparent 28%),
-    linear-gradient(135deg, #0b211b 0%, #134235 100%);
+    radial-gradient(circle at 92% 20%, rgba(59, 130, 246, 0.22), transparent 30%),
+    linear-gradient(135deg, #07182f 0%, #0e2f56 100%);
   color: var(--white);
   box-shadow: var(--shadow-lg);
 }
@@ -1036,8 +1057,8 @@ summary:focus-visible {
 .legal-hero {
   padding: 58px 0 46px;
   background:
-    radial-gradient(circle at 90% 0%, rgba(31, 181, 139, 0.2), transparent 32%),
-    linear-gradient(135deg, #0a1e19 0%, #123b30 100%);
+    radial-gradient(circle at 90% 0%, rgba(59, 130, 246, 0.2), transparent 34%),
+    linear-gradient(135deg, #07182f 0%, #0e2f56 100%);
   color: var(--white);
 }
 
@@ -1122,7 +1143,7 @@ summary:focus-visible {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   background: var(--surface);
-  box-shadow: 0 10px 30px rgba(8, 27, 23, 0.04);
+  box-shadow: 0 10px 30px rgba(7, 22, 46, 0.04);
 }
 
 .legal-meta {
@@ -1143,7 +1164,7 @@ summary:focus-visible {
   padding: 15px 17px;
   border: 1px solid #f0d58a;
   border-radius: 14px;
-  background: var(--amber-soft);
+  background: var(--warning-soft);
   color: #5c4700;
   font-size: 0.9rem;
 }
